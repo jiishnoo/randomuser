@@ -1,0 +1,38 @@
+<div id="bg"
+     style="min-height: 100vh; background-color: beige;">
+
+  @if (istrue) {
+  <div class="container d-flex justify-content-center align-items-center min-vh-100">
+    <div class="card shadow-lg p-4 text-center"
+         style="max-width: 400px; width: 100%; border-radius: 15px;">
+
+      <h1 class="fw-bold mb-4 text-primary">
+        {{ userName.first }}
+      </h1>
+
+      <img [src]="image"
+           alt="user image"
+           style="max-height: 250px; width: 100%; object-fit: cover; border-radius: 10px; margin-bottom: 15px;">
+      <button class="btn btn-primary btn-lg w-100"
+              (click)="btnclick()">
+        Next
+      </button>
+
+    </div>
+  </div>
+  }
+  @else {
+  <div class="container d-flex justify-content-center align-items-center min-vh-100">
+    <div class="card bg-dark text-white shadow-lg p-4 text-center"
+         style="max-width: 400px; width: 100%; border-radius: 15px;">
+
+      <button class="btn btn-warning btn-lg w-100"
+              (click)="btnclick()">
+        Click
+      </button>
+
+    </div>
+  </div>
+  }
+
+</div>

@@ -3,7 +3,7 @@
   "version": 1,
   "newProjectRoot": "projects",
   "projects": {
-    "random": {
+    "task-2": {
       "projectType": "application",
       "schematics": {},
       "root": "",
@@ -56,10 +56,10 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "random:build:production"
+              "buildTarget": "task-2:build:production"
             },
             "development": {
-              "buildTarget": "random:build:development"
+              "buildTarget": "task-2:build:development"
             }
           },
           "defaultConfiguration": "development"
